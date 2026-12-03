@@ -1,4 +1,4 @@
 Hey it's a zombie story!!
 It was a dark story nigh in Resident Evil land
-I hate this change.
+NetworkChuck dropped his coffee cup in a gutter, stopped, looked back and a zombie emerged from the shadows.
 
